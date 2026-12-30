@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darblex.github.io/prinka/sitemap.xml

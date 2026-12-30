@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הזמנה | PRINKA Pocket</title>
+<meta name="description" content="השלמת הזמנה של PRINKA Pocket. משלוח חינם ואחריות 12 חודשים.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1C1630">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/styles.css?v=1">
+</head>
+<body>
+<a class="skip" href="#order-main">דילוג לתוכן</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="PRINKA דף הבית">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB3CD"/><stop offset="1" stop-color="#FF5C96"/></linearGradient></defs>
+        <rect x="20" y="14" width="70" height="80" rx="20" fill="url(#lg)"/>
+        <path d="M90 66v16a12 12 0 0 1-12 12H62z" fill="#FFC93C"/>
+        <circle cx="42" cy="40" r="8" fill="#FFF8F1"/>
+        <path d="M32 66h30" stroke="#FFF8F1" stroke-width="8" stroke-linecap="round"/>
+        <path d="M99 12l3.2 8.3 8.3 3.2-8.3 3.2L99 35l-3.2-8.3-8.3-3.2 8.3-3.2z" fill="#FFC93C"/>
+      </svg>
+      <span><span class="logo-word">PRINKA</span><span class="logo-sub">POCKET PRINTER</span></span>
+    </a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a href="index.html#what">שבעת הצבעים</a>
+      <a href="index.html#how">איך זה עובד</a>
+      <a href="index.html#faq">שאלות</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn--ghost btn--sm" href="index.html">חזרה לחנות</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="wrap">
+    <h1>השלמת הזמנה</h1>
+    <p>בוחרים אפשרות, ממלאים פרטי משלוח, ומאשרים. נחזור אליכם לאישור לפני החיוב. כל השדות המסומנים חובה, והטופס לוקח פחות מדקה.</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="order-grid" id="order-main">
+    <form id="order-form" novalidate>
+
+      <section class="panel" aria-labelledby="h-plan">
+        <h2 id="h-plan">בחירת חבילה</h2>
+        <div class="plan-opts">
+          <label class="plan">
+            <input type="radio" name="plan" value="single" checked>
+            <span>
+              <strong>PRINKA Pocket</strong>
+              <small>מדפסת אחת, 3 גלילי מדבקה, כבל ומדריך</small>
+            </span>
+            <span class="plan-price">₪199</span>
+          </label>
+          <label class="plan">
+            <input type="radio" name="plan" value="duo">
+            <span>
+              <strong>זוג PRINKA Pocket</strong>
+              <small>שתי מדפסות, חוסכים ₪69</small>
+            </span>
+            <span class="plan-price">₪329</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="h-ship">
+        <h2 id="h-ship">פרטי משלוח</h2>
+        <div class="field-grid">
+          <div class="field" data-field="fullname">
+            <label for="fullname">שם מלא</label>
+            <input id="fullname" name="fullname" type="text" autocomplete="name" required placeholder="ישראל ישראלי">
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field" data-field="phone">
+            <label for="phone">טלפון נייד</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="050-000-0000" dir="ltr">
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field" data-field="email">
+            <label for="email">דוא״ל (לא חובה)</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" dir="ltr">
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field" data-field="city">
+            <label for="city">עיר או יישוב</label>
+            <input id="city" name="city" type="text" autocomplete="address-level2" required>
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field field--full" data-field="street">
+            <label for="street">רחוב ומספר בית</label>
+            <input id="street" name="street" type="text" autocomplete="street-address" required>
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field" data-field="zip">
+            <label for="zip">מיקוד (לא חובה)</label>
+            <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" dir="ltr">
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field field--full" data-field="notes">
+            <label for="notes">הערות להזמנה (לא חובה)</label>
+            <textarea id="notes" name="notes" placeholder="קומה, כניסה, או בקשה מיוחדת"></textarea>
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field field--full" data-field="consent">
+            <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;font-family:var(--font-body)">
+              <input type="checkbox" name="consent" style="width:20px;height:20px;min-height:0;margin-top:4px;accent-color:var(--ink)">
+              <span>קראתי ואני מאשר את <a href="policy.html#terms">תקנון החנות</a> ואת <a href="policy.html#privacy">מדיניות הפרטיות</a>.</span>
+            </label>
+            <span class="err" role="alert"></span>
+          </div>
+        </div>
+      </section>
+
+    </form>
+
+    <aside class="summary" aria-labelledby="h-sum">
+      <h2 id="h-sum">סיכום הזמנה</h2>
+      <div class="sum-row"><span>חבילה</span><span id="sum-plan">PRINKA Pocket</span></div>
+      <div class="sum-row"><span>יחידות</span><span id="sum-units">1</span></div>
+      <div class="sum-row"><span>משלוח</span><span id="sum-ship">משלוח חינם</span></div>
+      <div class="sum-row"><span>חיסכון</span><span id="sum-save">₪69</span></div>
+      <div class="sum-row total"><span>לתשלום</span><span id="sum-total">₪199</span></div>
+      <button class="btn btn--primary btn--block" type="submit" form="order-form">אישור הזמנה</button>
+      <p class="fine" id="delivery-note"></p>
+      <p class="fine">אין חיוב באתר. נציג חוזר אליכם לאישור ההזמנה ולפרטי התשלום.</p>
+      <ul class="sum-trust">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>משלוח חינם עד הבית</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>אחריות 12 חודשים</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>החזרה תוך 14 יום</li>
+      </ul>
+    </aside>
+  </div>
+
+  <section class="order-done" id="order-done" aria-live="polite">
+    <h2>ההזמנה נרשמה</h2>
+    <div aria-hidden="true" style="width:64px;height:64px;border-radius:50%;background:rgba(46,125,91,.12);color:#2E7D5B;display:flex;align-items:center;justify-content:center;margin:18px auto 0"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l4 4 10-10"/></svg></div>
+    <p>קיבלנו את הבקשה שלכם. נציג יחזור אליכם בהקדם לאישור ולפרטי התשלום.</p>
+    <p class="small" style="margin-top:18px">מספר הזמנה</p>
+    <span class="order-id" id="done-id">PR-000000-0000</span>
+    <p id="done-total" style="margin-top:14px;font-weight:600"></p>
+    <p style="margin-top:10px;font-size:15px">נציג יחזור אליכם בטלפון או בוואטסאפ לאישור הכתובת ופרטי התשלום.</p>
+    <ol style="margin:20px auto 0;max-width:420px;text-align:right;display:grid;gap:8px;color:var(--muted);font-size:16px;padding-inline-start:20px">
+      <li>נציג מאשר איתכם את ההזמנה והכתובת.</li>
+      <li>משלמים בקישור מאובטח או בטלפון.</li>
+      <li>החבילה יוצאת תוך 1 עד 2 ימי עסקים, עם מספר מעקב.</li>
+    </ol>
+    <div style="margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a class="btn btn--primary" id="done-wa" href="#" hidden>שליחת פרטי ההזמנה בוואטסאפ</a>
+      <a class="btn btn--dark" href="index.html">חזרה לחנות</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-note" style="margin-top:0;border-top:none;padding-top:0">
+      <span>© 2026 PRINKA. כל הזכויות שמורות.</span>
+      <span>
+        <a href="about.html">אודות</a>
+        <a href="policy.html#terms" style="margin-inline-start:16px">תקנון</a>
+        <a href="policy.html#shipping" style="margin-inline-start:16px">משלוחים והחזרות</a>
+        <a href="policy.html#privacy" style="margin-inline-start:16px">פרטיות</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/config.js?v=1"></script>
+<script src="assets/js/app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>PRINKA · Visual Studio</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+  :root{--ink:#1C1630;--plum:#2B1B45;--pink:#FF8FB6;--pink-hi:#FFB3CD;--pink-deep:#FF5C96;--lemon:#FFC93C;--cream:#FFF8F1;--muted:#C9BFEA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#0c0a10}
+  body{font-family:'Assistant',system-ui,sans-serif;color:var(--cream)}
+  .frame{position:relative;overflow:hidden;display:none}
+  .frame.on{display:block}
+  .glow{position:absolute;inset:0;z-index:-1;background:radial-gradient(520px 380px at 84% 10%,rgba(255,143,182,.3),transparent 62%),radial-gradient(480px 380px at 6% 96%,rgba(255,201,60,.2),transparent 62%),var(--ink)}
+  .lock{display:flex;flex-direction:column;align-items:center;direction:ltr}
+  .lock svg{width:84px;height:84px}
+  .lock .w{font-family:'Fredoka',sans-serif;font-weight:700;font-size:42px;letter-spacing:.16em;line-height:1;margin-top:8px;padding-left:.16em}
+  .lock .t{font-family:'Fredoka',sans-serif;font-weight:600;font-size:11px;letter-spacing:.34em;color:var(--pink);margin-top:9px;padding-left:.34em}
+  .shot{border-radius:34px;overflow:hidden;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+  .shot img{display:block;width:100%;height:100%;object-fit:contain}
+
+  #f-feed{width:1080px;height:1080px}
+  .feed-in{position:absolute;inset:0;padding:64px 70px 58px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+  .feed-in h1{font-family:'Rubik',sans-serif;font-weight:900;font-size:78px;line-height:1.02;letter-spacing:-.02em}
+  .feed-in h1 em{font-style:normal;color:var(--pink)}
+  .feed-in .sub{font-family:'Rubik',sans-serif;font-weight:500;font-size:30px;color:var(--muted);margin-top:14px}
+  .feed-shot{width:430px;height:430px}
+  .feed-foot{display:flex;align-items:center;gap:18px;font-family:'Rubik',sans-serif;font-weight:700;font-size:30px}
+  .feed-foot .pill{background:var(--lemon);color:var(--ink);border-radius:999px;padding:10px 26px}
+
+  #f-story{width:1080px;height:1920px}
+  .story-in{position:absolute;inset:0;padding:250px 80px 330px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+  .story-in h2{font-family:'Rubik',sans-serif;font-weight:900;font-size:96px;line-height:1.02}
+  .story-in h2 em{font-style:normal;color:var(--pink)}
+  .story-shot{width:660px;height:660px}
+  .story-cta{margin-top:34px;background:var(--pink-deep);color:var(--ink);font-family:'Rubik',sans-serif;font-weight:900;font-size:38px;border-radius:999px;padding:22px 54px}
+
+  #f-og{width:1200px;height:630px}
+  .og-in{position:absolute;inset:0;padding:56px 68px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+  .og-copy{display:flex;flex-direction:column;align-items:flex-start;text-align:right;gap:16px}
+  .og-copy h2{font-family:'Rubik',sans-serif;font-weight:900;font-size:66px;line-height:1.04;letter-spacing:-.02em}
+  .og-copy h2 em{font-style:normal;color:var(--pink)}
+  .og-copy p{font-family:'Rubik',sans-serif;font-weight:500;font-size:26px;color:var(--muted)}
+  .og-price{display:flex;align-items:center;gap:14px;font-family:'Rubik',sans-serif;font-weight:900;font-size:44px}
+  .og-price span{background:var(--lemon);color:var(--ink);font-size:22px;font-weight:700;border-radius:999px;padding:6px 18px}
+  .og-shot{width:430px;height:430px;flex:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="pm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB3CD"/><stop offset="1" stop-color="#FF5C96"/></linearGradient>
+  <symbol id="mk" viewBox="0 0 120 120">
+    <rect x="20" y="14" width="70" height="80" rx="20" fill="url(#pm)"/>
+    <path d="M90 66v16a12 12 0 0 1-12 12H62z" fill="#FFC93C"/>
+    <circle cx="42" cy="40" r="8" fill="#FFF8F1"/>
+    <path d="M32 66h30" stroke="#FFF8F1" stroke-width="8" stroke-linecap="round"/>
+    <path d="M99 12l3.2 8.3 8.3 3.2-8.3 3.2L99 35l-3.2-8.3-8.3-3.2 8.3-3.2z" fill="#FFC93C"/>
+  </symbol>
+</defs></svg>
+
+<section class="frame" id="f-feed">
+  <div class="glow"></div>
+  <div class="feed-in">
+    <div class="lock"><svg><use href="#mk"/></svg><div class="w">PRINKA</div><div class="t">POCKET PRINTER</div></div>
+    <div>
+      <h1>הטלפון שלך <em>מדפיס</em>.</h1>
+      <div class="sub">מדבקות ותמונות תוך שנייה — בלי דיו</div>
+    </div>
+    <div class="shot feed-shot"><img src="../assets/img/hero-pink.png" alt="PRINKA Pocket" width="1024" height="1024"></div>
+    <div class="feed-foot"><span class="pill">₪199</span><span>משלוח חינם · אחריות 12 חודשים</span></div>
+  </div>
+</section>
+
+<section class="frame" id="f-story">
+  <div class="glow"></div>
+  <div class="story-in">
+    <div class="lock"><svg><use href="#mk"/></svg><div class="w">PRINKA</div><div class="t">POCKET PRINTER</div></div>
+    <div>
+      <h2>הטלפון שלך<br><em>מדפיס</em>.</h2>
+    </div>
+    <div class="shot story-shot"><img src="../assets/img/hero-pink.png" alt="PRINKA Pocket" width="1024" height="1024"></div>
+    <div>
+      <div class="story-cta">₪199 · משלוח חינם</div>
+    </div>
+  </div>
+</section>
+
+<section class="frame" id="f-og">
+  <div class="glow"></div>
+  <div class="og-in">
+    <div class="og-copy">
+      <div class="lock" style="align-items:flex-start"><svg style="width:60px;height:60px"><use href="#mk"/></svg><div class="w" style="font-size:30px">PRINKA</div></div>
+      <h2>הטלפון שלך <em>מדפיס</em>.</h2>
+      <p>מדפסת כיס אלחוטית — מדבקות ותמונות תוך שנייה</p>
+      <div class="og-price">₪199 <span>משלוח חינם</span></div>
+    </div>
+    <div class="shot og-shot"><img src="../assets/img/hero-pink.png" alt="PRINKA Pocket" width="1024" height="1024"></div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var q = new URLSearchParams(location.search).get('f');
+  var frames = [].slice.call(document.querySelectorAll('.frame'));
+  if (q) frames.forEach(function(f){ f.classList.toggle('on', f.id === 'f-' + q); });
+  else frames.forEach(function(f){ f.classList.add('on'); });
+})();
+</script>
+</body>
+</html>

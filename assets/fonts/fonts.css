@@ -1,0 +1,14 @@
+/* PRINKA self-hosted fonts (Google Fonts, OFL) */
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:600;font-display:swap;src:url('fredoka-latin-600.woff2') format('woff2')}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:swap;src:url('fredoka-latin-700.woff2') format('woff2')}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:500;font-display:swap;src:url('rubik-hebrew-500.woff2') format('woff2')}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:700;font-display:swap;src:url('rubik-hebrew-700.woff2') format('woff2')}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:700;font-display:swap;src:url('rubik-latin-700.woff2') format('woff2')}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:900;font-display:swap;src:url('rubik-hebrew-900.woff2') format('woff2')}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:900;font-display:swap;src:url('rubik-latin-900.woff2') format('woff2')}
+@font-face{font-family:'Assistant';font-style:normal;font-weight:400;font-display:swap;src:url('assistant-hebrew-400.woff2') format('woff2')}
+@font-face{font-family:'Assistant';font-style:normal;font-weight:600;font-display:swap;src:url('assistant-hebrew-600.woff2') format('woff2')}
+@font-face{font-family:'Assistant';font-style:normal;font-weight:700;font-display:swap;src:url('assistant-hebrew-700.woff2') format('woff2')}
+@font-face{font-family:'Assistant';font-style:normal;font-weight:400;font-display:swap;src:url('assistant-latin-400.woff2') format('woff2')}
+@font-face{font-family:'Assistant';font-style:normal;font-weight:600;font-display:swap;src:url('assistant-latin-600.woff2') format('woff2')}
+@font-face{font-family:'Assistant';font-style:normal;font-weight:700;font-display:swap;src:url('assistant-latin-700.woff2') format('woff2')}
